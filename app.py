@@ -302,6 +302,31 @@ with st.sidebar:
         label_visibility="collapsed"
     )
 
+    # Developer credit and copyright
+    st.markdown("""
+    <div style="
+        margin-top: 28px;
+        padding-top: 14px;
+        border-top: 1px solid #1E3A63;
+        text-align: center;
+    ">
+        <div style="font-size: 11px; color: #AABBCD !important;">
+            Developed by
+        </div>
+        <div style="
+            font-size: 13px;
+            font-weight: 700;
+            color: #FFFFFF !important;
+            margin-top: 5px;
+        ">
+            MD SHAKIB HASAN SHAFIN
+        </div>
+        <div style="font-size: 10px; color: #AABBCD !important; margin-top: 7px;">
+            © 2026 Shafin. All Rights Reserved.
+        </div>
+    </div>
+    """, unsafe_allow_html=True)
+
 
 # ================= OVERVIEW =================
 if page.endswith("Overview"):
