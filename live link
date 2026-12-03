@@ -1,0 +1,2 @@
+https://edupredict-ai-shafin.streamlit.app/
+python -m streamlit run app.py
